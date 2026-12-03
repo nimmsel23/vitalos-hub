@@ -1,62 +1,48 @@
 # THE METAL / Jin
 
-Stand: 2026-12-03. Konzeptentwurf und Pilotplanung, keine veröffentlichte Leistungszusage.
+Stand: 2026-12-04, überarbeitet. Konzeptentwurf und Pilotplanung. Anonymisiert, keine Klientennamen.
 
-## Grundlage
-Siehe ../strategy/wuxing-transformation-architecture.md. THE METAL ist das geplante Folgeangebot für Menschen, die bereits trainieren und eine passendere Struktur sowie eine gezieltere Weiterentwicklung benötigen. Es ist nicht bloß ein härteres THE FIRE und setzt dessen Kauf nicht zwingend voraus.
+Grundlage: ../strategy/wuxing-transformation-architecture.md und shui-water.md
+
+## Kern
+THE METAL ist die Progression für den Sommer. Es ist die Antwort auf Wasser: Wenn das Wasser das Feuer zu regulieren versucht und das Training zu kippen droht, braucht es ein neues Programm, das Struktur in Form bringt und den Willen schärft. Metall ist Form, Präzision, Auswahl und gerichtete Progression.
+
+## Elementlogik (Eigenlogik von vitalos)
+- Feuer ist Training: Aktion und Form.
+- Wasser ist das Formlose nach dem Training: Entspannung, Schwere am Abend, Aufhör-Schwelle der Anfänger.
+- Erde ist der ausklingende Faktor: Ernährung, Versorgung, tragfähiger Alltag.
+- Metall reguliert das überschüssige Wasser: Es bringt das Formlose wieder in Form und schärft den Willen.
+
+Diese Zuordnung ist die Coaching-Philosophie von vitalos und wird so ernst genommen, wie sie gemeint ist. Sie ist Bild- und Orientierungssprache, keine physiologische Erklärung. Der Programmaufbau stützt sich auf trainingsfachliche Planung, nicht auf die Elementmetapher allein.
 
 ## Positionierung
-Leitidee: Deine Kraft. Neu ausgerichtet.
-Verbindung zu THE FIRE: Was du im Feuer begonnen hast, bekommt jetzt Form.
-Konkreter Nutzen als Entwicklungshypothese: Ein verständlicher Trainingsrahmen mit klaren nächsten Schritten, angepasst an Trainingsstand und Alltag. Sommer ist eine geplante Kommunikationsbühne, keine zwingende Startbedingung. Preis, Dauer, Betreuungsumfang und verbindliche Ergebnisse sind offen.
+Leitideen: Deine Kraft. Neu ausgerichtet. Was du im Feuer begonnen hast, bekommt jetzt Form.
+Zielgruppe: Menschen, die bereits trainieren und eine Struktur brauchen, um dabei zu bleiben und gezielt voranzukommen.
+Sommer ist die geplante Kommunikationsbühne. Preis, Dauer und Betreuungsumfang sind offen.
 
-## Symbolische Architektur
-Feuer steht für begonnenen Einsatz; Wasser für Regulation, Ruhe und gegebenenfalls erlebte Überforderung; Erde für Ernährung, Versorgung und tragfähigen Alltag. Metall bezeichnet in unserer eigenen Markensprache Auswahl, Präzision, Struktur und gerichtete Progression. Alle Qualitäten dürfen im Programm vorkommen.
+## Programmaufbau
+- Zwei Ganzkörpereinheiten A und B pro Woche als Struktur.
+- Klare Progression statt Beliebigkeit: Belastung, Umfang und Pausen werden individuell festgelegt.
+- Ausfallregel ohne automatische Verdopplung der Belastung.
+- Abschluss jeder Einheit mit Herunterfahren (Wasser) und Ernährungsorientierung (Erde).
+- Progression und Entlastung nach vereinbarten Kriterien, nicht aus der Metapher abgeleitet.
 
-Nietzsche inspiriert die Perspektive auf Widerstand und schöpferische Selbstgestaltung. Alchemie liefert das Bild geführter Formgebung. Dies sind symbolische Perspektiven, keine physiologischen Erklärungen oder garantierten Persönlichkeitseffekte. Metall gibt der Trainingspraxis Form, nicht dem Menschen erst einen Wert.
+## Erster Pilot (anonymisiert)
+Ein Klient steht im Wasser, vor allem durch einen emotionalen Umbruch im neuen Lebensabschnitt. Sein Bro-Split-Plan wird zu A+B-Ganzkörper-Einheiten. Das übrig gebliebene Feuer wird wieder fürs Krafttraining kanalisiert, und die Struktur gibt dem Gefühl subjektiver körperlicher Bedeutungslosigkeit Halt.
 
-Traditionelles Wuxing: Erde bringt Metall hervor; Metall bringt Wasser hervor; Erde begrenzt Wasser. Die Aussage Metall reguliert überschüssiges Wasser ist keine klassische Kontrollbeziehung. Im eigenen Konzept kann eine klare Trainingsstruktur beim Umgang mit einem unübersichtlichen Alltag helfen; diese Hypothese darf nicht als traditionelle oder medizinische Wirkung dargestellt werden.
+Vor Beginn gemeinsam klären: Ziele, Erfahrung, Beschwerden und Belastungsgrenzen, zwei realistische Zeitfenster, Begleitung und Rückmeldung. Einwilligung für Dokumentation einholen. Keine sensiblen Rohdaten im öffentlichen Repo.
 
-## Erster Pilot: Bro-Split zu A/B
-Anonymisierter Einzelfall. Keine Namen oder privaten Beziehungsdetails dokumentieren. Geplant sind zwei Ganzkörpereinheiten pro Woche, A und B, als Weiterentwicklung der bisherigen Trainingsorganisation.
+## Evidenz und Grenzen
+Bei vergleichbarem Volumen ist eine generelle Überlegenheit von Ganzkörper- gegenüber Splittraining nicht belegt. Der Nutzen von THE METAL liegt in Passung, Verständlichkeit und Umsetzbarkeit, die der Pilot prüfen soll. Ein Einzelfall erlaubt keine allgemeine Wirksamkeitsbehauptung. Startquelle: https://pubmed.ncbi.nlm.nih.gov/38595233/
 
-Hypothese: Der neue Rahmen lässt sich unter veränderten Lebensbedingungen besser umsetzen und ermöglicht eine passende Weiterentwicklung. Der Pilot soll das prüfen, nicht voraussetzen. Bei vergleichbarem Volumen ist eine generelle Überlegenheit von Ganzkörper- gegenüber Splittraining nicht belegt; siehe Quellen zur Nachprüfung.
+## Messaging-Richtungen
+Außen klar und konkret, innen philosophisch fundiert. Textrichtung: Du hast angefangen. Jetzt gib deiner Kraft eine Richtung. Darunter die tatsächlich vereinbarte Leistung erklären. Keine Heilung emotionaler Krisen, keine automatische Disziplin, keine garantierte Körperverwandlung, keine Überlegenheit von A/B behaupten. Keine Kundengeschichte ohne gesonderte Freigabe.
 
-Vor Beginn gemeinsam klären:
-- Welche Ziele und Unterstützung wünscht die Person selbst?
-- Welche Erfahrung, Beschwerden, Belastungsgrenzen und Trainingsmöglichkeiten liegen vor?
-- Welche zwei Zeitfenster sind realistisch?
-- Welche Begleitung, Dokumentation und Rückmeldung werden vereinbart?
+## Arbeitspakete (GitHub-Issues)
+1. Evidenz und fachliche Grenzen: Issue #2
+2. A/B-Pilot und Betreuung spezifizieren: Issue #3
+3. Positionierung und Sommer-Messaging: Issue #4
+4. Pilot auswerten und Produktentscheidung: Issue #5
 
-Trainingsgestaltung als noch auszuarbeitender Auftrag:
-- A und B hinsichtlich Bewegungsmustern und Muskelgruppen sinnvoll planen.
-- Übungen, Umfang, Belastung, Pausen und Anpassungsregeln individuell festlegen.
-- Eine klare Regel für ausgefallene Einheiten vereinbaren; keine automatische Verdopplung der Belastung.
-- Progression und Entlastung anhand der vereinbarten Kriterien steuern.
-- Keine aus der Elementmetapher abgeleitete Belastungssteigerung.
-
-## Pilotbeobachtung
-Mit Einwilligung in einer geeigneten vertraulichen Ablage dokumentieren: geplante und absolvierte Einheiten, Verständlichkeit des Plans, subjektive Belastung und Erholung, vereinbarte Trainingsentwicklung sowie Rückmeldung zur Alltagspassung. Keine sensiblen Rohdaten im öffentlichen Repository.
-
-Vor Start werden Dauer, Review-Zeitpunkte und individuelle Erfolgskriterien gemeinsam festgelegt. Diese Angaben sind noch offen. Ein Einzelfall erlaubt keine allgemeine Wirksamkeitsbehauptung. Bei Problemen wird angepasst; emotionale Belastung wird weder diagnostiziert noch als Verkaufsdruck genutzt.
-
-## Marketing-Agent
-Außen klar und konkret, innen philosophisch fundiert. Textvorschlag: Du hast angefangen. Jetzt gib deiner Kraft eine Richtung. Darunter die tatsächlich vereinbarte Leistung erklären. Keine Heilung emotionaler Krisen, automatische Disziplin, garantierte Körperverwandlung oder allgemeine Überlegenheit von A/B versprechen. Keine Kundengeschichte ohne gesonderte Freigabe veröffentlichen.
-
-## Vier Arbeitspakete für spätere GitHub-Issues
-Diese Liste erzeugt noch keine Issues.
-
-### 1. Evidenz und fachliche Grenzen
-Ergebnis: kurze Quellenmatrix zu Split/Ganzkörper, Trainingsdosierung und Umsetzbarkeit. Abnahme: Originalquellen, Zielgruppen, Ergebnisse und Grenzen sind nachvollziehbar; Symbolik ist getrennt. Startquelle: https://pubmed.ncbi.nlm.nih.gov/38595233/
-
-### 2. A/B-Pilot und Betreuung spezifizieren
-Ergebnis: individualisierbare Planvorlage, Progressions- und Ausfallregeln sowie Betreuungsvorschlag. Abnahme: Zeitfenster, Übungen, Dosierung, Anpassung und Rückmeldung sind fachlich geprüft; klientenspezifische Daten bleiben vertraulich. Keine erfundenen Pflichtübungen oder Betreuungsleistungen.
-
-### 3. Positionierung und Sommer-Messaging entwickeln
-Ergebnis: Angebotsentwurf, Abgrenzung zu THE FIRE, verständliche Leistungsbeschreibung und zwei Messaging-Varianten. Abnahme: Preis, Dauer und Leistungen sind entweder freigegeben oder sichtbar offen; keine unbelegten Versprechen.
-
-### 4. Pilot auswerten und Produktentscheidung treffen
-Ergebnis: anonymisierte Auswertung entlang vorher vereinbarter Kriterien. Abnahme: Beobachtung und Interpretation sind getrennt; Entscheidung zu Anpassung, weiterem Pilot oder Angebot dokumentiert; keine Verallgemeinerung des Einzelfalls.
-
-## Nächste Schritte
-Nach diesem Commit: Draft-PR nach main, vier tatsächliche GitHub-Issues und verknüpfte Dokumentation beziehungsweise Planung in Linear vorbereiten. Jeder externe Schreibvorgang benötigt eigene Freigabe. Kein Merge oder Deployment durch diesen Konzept-Commit.
+## Beziehung zu Wasser
+Der Übergang von Wasser zu Metall ist ein eigenes Thema: Woran erkennt der Coach, dass ein Klient Struktur braucht? Siehe shui-water.md, Arbeitspaket 4.
